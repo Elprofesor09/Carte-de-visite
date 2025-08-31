@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Carte de Visite</string>
+    <string name="Name">El profesor</string>
+    <string name="Title">TYN Entrprise</string>
+    <string name="Phone">0103904993</string>
+    <string name="Share">\@elprofesor</string>
+    <string name="Email">profesor@email.com</string>
+</resources>
